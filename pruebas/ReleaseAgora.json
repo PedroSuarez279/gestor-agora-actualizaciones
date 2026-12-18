@@ -1,0 +1,347 @@
+{
+    "Commit":  "42d307f1421cf0cebe0e755183720d8d5f60755f",
+    "Version":  "2026.12.18.6",
+    "Files":  [
+                  {
+                      "Name":  "Abrir conexion.cmd",
+                      "Sha256":  "ED88A56A3ED433F93BCB79F9006BFD72084610893C2BEBF966E3EF75074681DD"
+                  },
+                  {
+                      "Name":  "ActualizarGestor.ps1",
+                      "Sha256":  "3CD0294EC07C30855021F89D45A7B8054B348E1A4A72EE1E2A34CA34F09BAA88"
+                  },
+                  {
+                      "Name":  "AplicarColorAgora.sql",
+                      "Sha256":  "5E592290750579FA85DD9831C21A16CE29B6658695CA140AB5D70FC20059251C"
+                  },
+                  {
+                      "Name":  "AsistenteAgora.ps1",
+                      "Sha256":  "EE49EA438E6F06CA16FFEBDDCE7D37593F57890C751843A13B16D034779D95AD"
+                  },
+                  {
+                      "Name":  "BajaCentroAgora.sql",
+                      "Sha256":  "482D2A29AD95E05D83C47DAF78FB30C9A169A96C3433AC45DD227D361EE9D5DB"
+                  },
+                  {
+                      "Name":  "CartaAgora.ps1",
+                      "Sha256":  "ECC50DE84DA2ADB3B7B520509F471886F7CAAB3C05E66AF12C13C1EA7AA8657E"
+                  },
+                  {
+                      "Name":  "Catalogo.ps1",
+                      "Sha256":  "5A691CD1AA22BF0CB14227DB830946025D42DB8B4E3855413CA83C5EBE25EE20"
+                  },
+                  {
+                      "Name":  "ClienteCarta.ps1",
+                      "Sha256":  "E655434475A0C0CE75506AA413B5C99FFD61B18BA8D6C3C9F587C87EE486491A"
+                  },
+                  {
+                      "Name":  "CompletarFormatosBebidas.sql",
+                      "Sha256":  "AF209F0F633AE9BB7DF33502870F884C6E7DE4B76D9482DF8851DD0B66CBA908"
+                  },
+                  {
+                      "Name":  "ComprobarColorAgora.sql",
+                      "Sha256":  "618DAD5B1F536091B55DC5A58E085BA9CFFAA63D19D31C12589A367778D164A9"
+                  },
+                  {
+                      "Name":  "Conexion.ps1",
+                      "Sha256":  "33FC3D06DA08943FDE26A250790DAA3B3C79C88DC624D68F55B3FBCB8B97377E"
+                  },
+                  {
+                      "Name":  "ConfigurarCarajilloAgora.sql",
+                      "Sha256":  "CF7F990E425CB10FB698D0A362407707D385174CDC880BE1175E70DC11BEAD87"
+                  },
+                  {
+                      "Name":  "ConfigurarFormatosCombinados.sql",
+                      "Sha256":  "E2C912C7924E3E900A255865A7206D0D8648A8D4281B0DD8342E8C0E40E28CA5"
+                  },
+                  {
+                      "Name":  "ConfigurarNotasCafeAgora.sql",
+                      "Sha256":  "77CA9CED1E8476800E6DA7A2BEED9DC34B5E59E8800814C8EF93CA800A595C1E"
+                  },
+                  {
+                      "Name":  "CrearGlobaltecAgora.sql",
+                      "Sha256":  "4A53D62B1FDEB1436566BDCCC74EB25A3CA83A805ECED4C0478CD5D363C78255"
+                  },
+                  {
+                      "Name":  "CrearPuntoVentaAgora.sql",
+                      "Sha256":  "A02885B7D39ED1843910C94FAE0238D01D6B8CEE8E1523E5434A71A41795EA98"
+                  },
+                  {
+                      "Name":  "EspacioCatalogo.ps1",
+                      "Sha256":  "E1C6F7484FA6A0AF02505EF6D8247CA4C90A4BE09EDE7700CA7F8A44855E620D"
+                  },
+                  {
+                      "Name":  "FlujosCatalogo.ps1",
+                      "Sha256":  "76998A661D1B87D110025CA8292C3CE3D5FACE0095FAECB5B8F5307BB999611B"
+                  },
+                  {
+                      "Name":  "FotosInternetAgora.ps1",
+                      "Sha256":  "FA5E9CB94528951738455EFA79B06C54001E8DAF7EE64F25BCDC66BE473076FD"
+                  },
+                  {
+                      "Name":  "GestionarUsuarioAgora.sql",
+                      "Sha256":  "404D5A162DAFFF18F95EBE7A50A19B3BD7B4EC9EBEFAAB97CAD000DC3D07AB4A"
+                  },
+                  {
+                      "Name":  "GuardarAnadidosAgora.sql",
+                      "Sha256":  "0799892651C18ADF699F91A4D5D70DCE499720DA4C11BE6969C1E9201370E47C"
+                  },
+                  {
+                      "Name":  "ImportacionAgora.ps1",
+                      "Sha256":  "761B9A91022AE6AAFDFF51B6536864FF81E8A952C50BD9A81748D8F2D2A2594E"
+                  },
+                  {
+                      "Name":  "ImportacionDirecta.sql",
+                      "Sha256":  "014005D29E00617187CE07D2F2A181BF038D98A4B826673D1F1F87C02A35D701"
+                  },
+                  {
+                      "Name":  "ImportarMenuAgora.ps1",
+                      "Sha256":  "772C0317FE0C4A80B34A194689AA4BACEAFC955DBBA581FF0EBD1665105CF114"
+                  },
+                  {
+                      "Name":  "ImportarUsuariosAgora.sql",
+                      "Sha256":  "259C8CD9530D947EF17C9486DE4BEB90256A45D6084438DD93791A444465BC1F"
+                  },
+                  {
+                      "Name":  "LectorPlano.cs",
+                      "Sha256":  "FA7559B686E5921080E758539419CB9BFE8D0F10637AD8E0EF964EFC1D96A1EF"
+                  },
+                  {
+                      "Name":  "MantenimientoAgora.ps1",
+                      "Sha256":  "5D3275DE9545E30532D7024CB7793AB38B0E4E51CCB7B57D989384973FE6A766"
+                  },
+                  {
+                      "Name":  "MantenimientoAgora.sql",
+                      "Sha256":  "13649729F42D3BD1368B8585FF8ECBBB0199D193976A7777D0112CD023930004"
+                  },
+                  {
+                      "Name":  "MenusAgora.ps1",
+                      "Sha256":  "05A2451ADDA7D8E4B37F27426A8752922897E37B33B81E9D99F3CDB669182C39"
+                  },
+                  {
+                      "Name":  "MenusAgora.sql",
+                      "Sha256":  "508904FADB43C5A4C45BF71B180032CC16B057C20A4A2C7595A18EA02E44755C"
+                  },
+                  {
+                      "Name":  "OperativaAgora.ps1",
+                      "Sha256":  "96F5C308E8703813074839800D91B31212109AF3E5AA4BE3896DD1D2E4756B73"
+                  },
+                  {
+                      "Name":  "OperativaAgora.sql",
+                      "Sha256":  "A8C6151149449BD292831732AAF2FDDDFE70EE643FA119E23EDF43A8C30793B2"
+                  },
+                  {
+                      "Name":  "OrdenCatalogoAgora.sql",
+                      "Sha256":  "EA33E8A43C627F25FBF7CA7EA4F6641E7CCABFFC0B589ED23E8E9293D09E242C"
+                  },
+                  {
+                      "Name":  "OrganizarBebidasAgora.sql",
+                      "Sha256":  "BCC307905FF9309EA3848E8E718A056A800840DB50F06D31BFACD0CDBC579530"
+                  },
+                  {
+                      "Name":  "PlantillasAgora.sql",
+                      "Sha256":  "A6F380CAB33150C2B812F32912F3FE7235624D24F4D8F2E2C6B8DB25764A5AB8"
+                  },
+                  {
+                      "Name":  "PublicarCentroAgora.sql",
+                      "Sha256":  "20F50FC1928451C3D261DEAB6EBF01F18BF06673A39DF60FE6905A8154F0F561"
+                  },
+                  {
+                      "Name":  "PuntosVentaAgora.ps1",
+                      "Sha256":  "9EE0717D659AD18DF8AA657C7DE97B857974F0EF64703782F5B51C7202790E7D"
+                  },
+                  {
+                      "Name":  "RepararFichaAgora.sql",
+                      "Sha256":  "EFBE3C611F0364A7A90EDD814372AF0D069A6C4B27439ECA5A5EE10F92409762"
+                  },
+                  {
+                      "Name":  "RepararPuntoVentaAgora.sql",
+                      "Sha256":  "4640CB8BFC4E95453C2051E0F9763E18F5D3087A1ACBED329CC4E3117B8688A9"
+                  },
+                  {
+                      "Name":  "ServicioAgora.ps1",
+                      "Sha256":  "300F29FA9B186B6B038CDE59CE78AF1F625C80C0C09D4A81036B22B9C7202F33"
+                  },
+                  {
+                      "Name":  "ServicioAgora.sql",
+                      "Sha256":  "6AE675728C89A0B71BF4E0EAEB72D6CC11B0FB196F541071BFC9F878FEB1159E"
+                  },
+                  {
+                      "Name":  "UsuariosAgora.ps1",
+                      "Sha256":  "5AFC659AA30216F02085BC80F411E009F4A0657553B335494AFF2536780CE075"
+                  }
+              ],
+    "Base":  "2026.12.18.5",
+    "Previous":  "v2026.12.18.5",
+    "Folder":  "v2026.12.18.6",
+    "PreviousFiles":  [
+                          {
+                              "Name":  "Abrir conexion.cmd",
+                              "Sha256":  "ED88A56A3ED433F93BCB79F9006BFD72084610893C2BEBF966E3EF75074681DD"
+                          },
+                          {
+                              "Name":  "ActualizarGestor.ps1",
+                              "Sha256":  "39A8436FD717ECD1542971690FEC7B1E8F4AF368678680D970B3F74468E48AB3"
+                          },
+                          {
+                              "Name":  "AplicarColorAgora.sql",
+                              "Sha256":  "5E592290750579FA85DD9831C21A16CE29B6658695CA140AB5D70FC20059251C"
+                          },
+                          {
+                              "Name":  "AsistenteAgora.ps1",
+                              "Sha256":  "EE49EA438E6F06CA16FFEBDDCE7D37593F57890C751843A13B16D034779D95AD"
+                          },
+                          {
+                              "Name":  "BajaCentroAgora.sql",
+                              "Sha256":  "482D2A29AD95E05D83C47DAF78FB30C9A169A96C3433AC45DD227D361EE9D5DB"
+                          },
+                          {
+                              "Name":  "CartaAgora.ps1",
+                              "Sha256":  "ECC50DE84DA2ADB3B7B520509F471886F7CAAB3C05E66AF12C13C1EA7AA8657E"
+                          },
+                          {
+                              "Name":  "Catalogo.ps1",
+                              "Sha256":  "5A691CD1AA22BF0CB14227DB830946025D42DB8B4E3855413CA83C5EBE25EE20"
+                          },
+                          {
+                              "Name":  "ClienteCarta.ps1",
+                              "Sha256":  "E655434475A0C0CE75506AA413B5C99FFD61B18BA8D6C3C9F587C87EE486491A"
+                          },
+                          {
+                              "Name":  "CompletarFormatosBebidas.sql",
+                              "Sha256":  "AF209F0F633AE9BB7DF33502870F884C6E7DE4B76D9482DF8851DD0B66CBA908"
+                          },
+                          {
+                              "Name":  "ComprobarColorAgora.sql",
+                              "Sha256":  "618DAD5B1F536091B55DC5A58E085BA9CFFAA63D19D31C12589A367778D164A9"
+                          },
+                          {
+                              "Name":  "Conexion.ps1",
+                              "Sha256":  "110333331C57F2C7AB52ADEAE277350CB685FD12D50C4F5AA243E40DCECCF4CE"
+                          },
+                          {
+                              "Name":  "ConfigurarCarajilloAgora.sql",
+                              "Sha256":  "CF7F990E425CB10FB698D0A362407707D385174CDC880BE1175E70DC11BEAD87"
+                          },
+                          {
+                              "Name":  "ConfigurarFormatosCombinados.sql",
+                              "Sha256":  "E2C912C7924E3E900A255865A7206D0D8648A8D4281B0DD8342E8C0E40E28CA5"
+                          },
+                          {
+                              "Name":  "ConfigurarNotasCafeAgora.sql",
+                              "Sha256":  "77CA9CED1E8476800E6DA7A2BEED9DC34B5E59E8800814C8EF93CA800A595C1E"
+                          },
+                          {
+                              "Name":  "CrearGlobaltecAgora.sql",
+                              "Sha256":  "4A53D62B1FDEB1436566BDCCC74EB25A3CA83A805ECED4C0478CD5D363C78255"
+                          },
+                          {
+                              "Name":  "CrearPuntoVentaAgora.sql",
+                              "Sha256":  "A02885B7D39ED1843910C94FAE0238D01D6B8CEE8E1523E5434A71A41795EA98"
+                          },
+                          {
+                              "Name":  "EspacioCatalogo.ps1",
+                              "Sha256":  "E1C6F7484FA6A0AF02505EF6D8247CA4C90A4BE09EDE7700CA7F8A44855E620D"
+                          },
+                          {
+                              "Name":  "FlujosCatalogo.ps1",
+                              "Sha256":  "76998A661D1B87D110025CA8292C3CE3D5FACE0095FAECB5B8F5307BB999611B"
+                          },
+                          {
+                              "Name":  "FotosInternetAgora.ps1",
+                              "Sha256":  "FA5E9CB94528951738455EFA79B06C54001E8DAF7EE64F25BCDC66BE473076FD"
+                          },
+                          {
+                              "Name":  "GestionarUsuarioAgora.sql",
+                              "Sha256":  "404D5A162DAFFF18F95EBE7A50A19B3BD7B4EC9EBEFAAB97CAD000DC3D07AB4A"
+                          },
+                          {
+                              "Name":  "GuardarAnadidosAgora.sql",
+                              "Sha256":  "0799892651C18ADF699F91A4D5D70DCE499720DA4C11BE6969C1E9201370E47C"
+                          },
+                          {
+                              "Name":  "ImportacionAgora.ps1",
+                              "Sha256":  "761B9A91022AE6AAFDFF51B6536864FF81E8A952C50BD9A81748D8F2D2A2594E"
+                          },
+                          {
+                              "Name":  "ImportacionDirecta.sql",
+                              "Sha256":  "014005D29E00617187CE07D2F2A181BF038D98A4B826673D1F1F87C02A35D701"
+                          },
+                          {
+                              "Name":  "ImportarMenuAgora.ps1",
+                              "Sha256":  "772C0317FE0C4A80B34A194689AA4BACEAFC955DBBA581FF0EBD1665105CF114"
+                          },
+                          {
+                              "Name":  "ImportarUsuariosAgora.sql",
+                              "Sha256":  "259C8CD9530D947EF17C9486DE4BEB90256A45D6084438DD93791A444465BC1F"
+                          },
+                          {
+                              "Name":  "LectorPlano.cs",
+                              "Sha256":  "FA7559B686E5921080E758539419CB9BFE8D0F10637AD8E0EF964EFC1D96A1EF"
+                          },
+                          {
+                              "Name":  "MantenimientoAgora.ps1",
+                              "Sha256":  "5D3275DE9545E30532D7024CB7793AB38B0E4E51CCB7B57D989384973FE6A766"
+                          },
+                          {
+                              "Name":  "MantenimientoAgora.sql",
+                              "Sha256":  "13649729F42D3BD1368B8585FF8ECBBB0199D193976A7777D0112CD023930004"
+                          },
+                          {
+                              "Name":  "MenusAgora.ps1",
+                              "Sha256":  "05A2451ADDA7D8E4B37F27426A8752922897E37B33B81E9D99F3CDB669182C39"
+                          },
+                          {
+                              "Name":  "MenusAgora.sql",
+                              "Sha256":  "508904FADB43C5A4C45BF71B180032CC16B057C20A4A2C7595A18EA02E44755C"
+                          },
+                          {
+                              "Name":  "OperativaAgora.ps1",
+                              "Sha256":  "96F5C308E8703813074839800D91B31212109AF3E5AA4BE3896DD1D2E4756B73"
+                          },
+                          {
+                              "Name":  "OperativaAgora.sql",
+                              "Sha256":  "A8C6151149449BD292831732AAF2FDDDFE70EE643FA119E23EDF43A8C30793B2"
+                          },
+                          {
+                              "Name":  "OrdenCatalogoAgora.sql",
+                              "Sha256":  "EA33E8A43C627F25FBF7CA7EA4F6641E7CCABFFC0B589ED23E8E9293D09E242C"
+                          },
+                          {
+                              "Name":  "OrganizarBebidasAgora.sql",
+                              "Sha256":  "BCC307905FF9309EA3848E8E718A056A800840DB50F06D31BFACD0CDBC579530"
+                          },
+                          {
+                              "Name":  "PlantillasAgora.sql",
+                              "Sha256":  "A6F380CAB33150C2B812F32912F3FE7235624D24F4D8F2E2C6B8DB25764A5AB8"
+                          },
+                          {
+                              "Name":  "PublicarCentroAgora.sql",
+                              "Sha256":  "20F50FC1928451C3D261DEAB6EBF01F18BF06673A39DF60FE6905A8154F0F561"
+                          },
+                          {
+                              "Name":  "PuntosVentaAgora.ps1",
+                              "Sha256":  "9EE0717D659AD18DF8AA657C7DE97B857974F0EF64703782F5B51C7202790E7D"
+                          },
+                          {
+                              "Name":  "RepararFichaAgora.sql",
+                              "Sha256":  "EFBE3C611F0364A7A90EDD814372AF0D069A6C4B27439ECA5A5EE10F92409762"
+                          },
+                          {
+                              "Name":  "RepararPuntoVentaAgora.sql",
+                              "Sha256":  "4640CB8BFC4E95453C2051E0F9763E18F5D3087A1ACBED329CC4E3117B8688A9"
+                          },
+                          {
+                              "Name":  "ServicioAgora.ps1",
+                              "Sha256":  "300F29FA9B186B6B038CDE59CE78AF1F625C80C0C09D4A81036B22B9C7202F33"
+                          },
+                          {
+                              "Name":  "ServicioAgora.sql",
+                              "Sha256":  "6AE675728C89A0B71BF4E0EAEB72D6CC11B0FB196F541071BFC9F878FEB1159E"
+                          },
+                          {
+                              "Name":  "UsuariosAgora.ps1",
+                              "Sha256":  "5AFC659AA30216F02085BC80F411E009F4A0657553B335494AFF2536780CE075"
+                          }
+                      ]
+}
