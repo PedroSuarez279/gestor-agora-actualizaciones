@@ -1,6 +1,6 @@
 {
-    "Commit":  "42d307f1421cf0cebe0e755183720d8d5f60755f",
-    "Version":  "2026.12.18.6",
+    "Commit":  "3c9f073d3f9372ff745aaf9176981c8f3d61db1b",
+    "Version":  "2026.12.18.7",
     "Files":  [
                   {
                       "Name":  "Abrir conexion.cmd",
@@ -28,7 +28,7 @@
                   },
                   {
                       "Name":  "Catalogo.ps1",
-                      "Sha256":  "5A691CD1AA22BF0CB14227DB830946025D42DB8B4E3855413CA83C5EBE25EE20"
+                      "Sha256":  "2D5CF60D3186338ED0A0E4F15C017D78B32A18F1FBEEAEEAE30265C857A32F10"
                   },
                   {
                       "Name":  "ClienteCarta.ps1",
@@ -44,7 +44,7 @@
                   },
                   {
                       "Name":  "Conexion.ps1",
-                      "Sha256":  "33FC3D06DA08943FDE26A250790DAA3B3C79C88DC624D68F55B3FBCB8B97377E"
+                      "Sha256":  "05D1B34C789183A220D08EE47BBB6963C682D91E0B8450794ABADCE7276881E7"
                   },
                   {
                       "Name":  "ConfigurarCarajilloAgora.sql",
@@ -72,7 +72,7 @@
                   },
                   {
                       "Name":  "FlujosCatalogo.ps1",
-                      "Sha256":  "76998A661D1B87D110025CA8292C3CE3D5FACE0095FAECB5B8F5307BB999611B"
+                      "Sha256":  "851BE090F4B3AC729DB5F6D64EB1C675F66110002D6427E8782649E2D8DEF19E"
                   },
                   {
                       "Name":  "FotosInternetAgora.ps1",
@@ -171,9 +171,9 @@
                       "Sha256":  "5AFC659AA30216F02085BC80F411E009F4A0657553B335494AFF2536780CE075"
                   }
               ],
-    "Base":  "2026.12.18.5",
-    "Previous":  "v2026.12.18.5",
-    "Folder":  "v2026.12.18.6",
+    "Base":  "2026.12.18.6",
+    "Previous":  "v2026.12.18.6",
+    "Folder":  "v2026.12.18.7",
     "PreviousFiles":  [
                           {
                               "Name":  "Abrir conexion.cmd",
@@ -181,7 +181,7 @@
                           },
                           {
                               "Name":  "ActualizarGestor.ps1",
-                              "Sha256":  "39A8436FD717ECD1542971690FEC7B1E8F4AF368678680D970B3F74468E48AB3"
+                              "Sha256":  "3CD0294EC07C30855021F89D45A7B8054B348E1A4A72EE1E2A34CA34F09BAA88"
                           },
                           {
                               "Name":  "AplicarColorAgora.sql",
@@ -217,7 +217,7 @@
                           },
                           {
                               "Name":  "Conexion.ps1",
-                              "Sha256":  "110333331C57F2C7AB52ADEAE277350CB685FD12D50C4F5AA243E40DCECCF4CE"
+                              "Sha256":  "33FC3D06DA08943FDE26A250790DAA3B3C79C88DC624D68F55B3FBCB8B97377E"
                           },
                           {
                               "Name":  "ConfigurarCarajilloAgora.sql",
