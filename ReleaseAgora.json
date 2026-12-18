@@ -42,7 +42,7 @@
                   },
                   {
                       "Name":  "Conexion.ps1",
-                      "Sha256":  "4A07F455EC9342F2D9D95988102A945C8433DC03CBE30E45D0B05437DDAE6D6B"
+                      "Sha256":  "110333331C57F2C7AB52ADEAE277350CB685FD12D50C4F5AA243E40DCECCF4CE"
                   },
                   {
                       "Name":  "ConfigurarCarajilloAgora.sql",
@@ -169,6 +169,6 @@
                       "Sha256":  "5AFC659AA30216F02085BC80F411E009F4A0657553B335494AFF2536780CE075"
                   }
               ],
-    "Folder":  "v2026.12.18.4",
-    "Version":  "2026.12.18.4"
+    "Folder":  "v2026.12.18.5",
+    "Version":  "2026.12.18.5"
 }
